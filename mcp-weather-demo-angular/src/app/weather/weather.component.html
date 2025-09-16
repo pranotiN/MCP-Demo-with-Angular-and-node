@@ -1,37 +1,39 @@
-<h1>Weather App</h1>
+<div class="weather-container">
+  <h1>Weather App</h1>
 
-<div>
-  <input type="text" placeholder="Enter city" #cityInput>
-  <button (click)="getWeather(cityInput.value)">Get Weather</button>
-</div>
-
-<hr>
-
-<div>
-  <input type="text" placeholder="Ask a question like 'what is the weather in London tomorrow?'" #queryInput>
-  <button (click)="getWeatherFromQuery(queryInput.value)">Ask</button>
-</div>
-
-<div *ngIf="weather && !weather.error">
-  <h2>Weather for {{ weather.city }} ({{ weather.date }})</h2>
-
-  <div *ngIf="weather.weatherData.current_weather">
-    <h3>Current Weather</h3>
-    <p>Temperature: {{ weather.weatherData.current_weather.temperature }} °C</p>
-    <p>Windspeed: {{ weather.weatherData.current_weather.windspeed }} km/h</p>
+  <div class="input-group">
+    <input type="text" placeholder="Enter city" #cityInput>
+    <button (click)="getWeather(cityInput.value)">Get Weather</button>
   </div>
 
-  <div *ngIf="weather.weatherData.daily">
-    <h3>Daily Forecast</h3>
-    <div *ngFor="let time of weather.weatherData.daily.time; let i = index">
-      <p>Date: {{ time }}</p>
-      <p>Max Temp: {{ weather.weatherData.daily.temperature_2m_max[i] }} °C</p>
-      <p>Min Temp: {{ weather.weatherData.daily.temperature_2m_min[i] }} °C</p>
-      <!-- You can add more details like weather_code here and map it to descriptions -->
+  <hr>
+
+  <div class="input-group">
+    <input type="text" placeholder="Ask a question like 'what is the weather in London tomorrow?'" #queryInput>
+    <button (click)="getWeatherFromQuery(queryInput.value)">Ask</button>
+  </div>
+
+  <div *ngIf="weather && !weather.error">
+    <h2>Weather for {{ weather.city }} ({{ weather.date }})</h2>
+
+    <div *ngIf="weather.weatherData.current_weather">
+      <h3>Current Weather</h3>
+      <p>Temperature: {{ weather.weatherData.current_weather.temperature }} °C</p>
+      <p>Windspeed: {{ weather.weatherData.current_weather.windspeed }} km/h</p>
+    </div>
+
+    <div *ngIf="weather.weatherData.daily">
+      <h3>Daily Forecast</h3>
+      <div *ngFor="let time of weather.weatherData.daily.time; let i = index" class="daily-forecast">
+        <p>Date: {{ time }}</p>
+        <p>Max Temp: {{ weather.weatherData.daily.temperature_2m_max[i] }} °C</p>
+        <p>Min Temp: {{ weather.weatherData.daily.temperature_2m_min[i] }} °C</p>
+        <!-- You can add more details like weather_code here and map it to descriptions -->
+      </div>
     </div>
   </div>
-</div>
 
-<div *ngIf="weather && weather.error">
-  <p>{{ weather.error }}</p>
+  <div *ngIf="weather && weather.error">
+    <p>{{ weather.error }}</p>
+  </div>
 </div>

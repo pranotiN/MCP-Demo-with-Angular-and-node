@@ -1,0 +1,94 @@
+:host {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #F0F8FF; /* AliceBlue - soft gray */
+  font-family: Arial, sans-serif;
+  color: #4682B4; /* SteelBlue - soft dark blue for text */
+}
+
+.weather-container {
+  background-color: #FFFFFF; /* White background for the card */
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  /* text-align: center; Removed */
+  max-width: 500px;
+  width: 90%;
+  margin: 0 auto; /* Center the container */
+}
+
+h1 {
+  color: #6A5ACD; /* SlateBlue - soft purple */
+  margin-bottom: 20px;
+  text-align: center; /* Keep h1 centered */
+}
+
+h2, h3 {
+  color: #4682B4; /* SteelBlue */
+  margin-top: 20px;
+  text-align: left; /* Align headings to left */
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  /* justify-content: center; Removed */
+  margin-bottom: 15px;
+}
+
+input[type="text"] {
+  padding: 12px 15px;
+  border: 1px solid #B0E0E6; /* PowderBlue */
+  border-radius: 8px;
+  margin-right: 10px;
+  width: 200px; /* Fixed width for input */
+  font-size: 16px;
+  color: #4682B4;
+  outline: none;
+}
+
+input[type="text"]::placeholder {
+  color: #87CEEB; /* SkyBlue */
+}
+
+button {
+  padding: 12px 20px;
+  background-color: #87CEEB; /* SkyBlue - New button color */
+  color: #000080; /* Navy - Darker text color */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+  outline: none;
+  width: 140px; /* Increased width for button to 140px */
+}
+
+button:hover {
+  background-color: #6495ED; /* CornflowerBlue - Darker hover */
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background-image: linear-gradient(to right, rgba(0, 0, 0, 0), #B0E0E6, rgba(0, 0, 0, 0));
+  margin: 30px 0;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #6A5ACD; /* SlateBlue */
+  text-align: left; /* Align paragraphs to left */
+}
+
+.daily-forecast div {
+  background-color: #FFFACD; /* LemonChiffon */
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  text-align: left; /* Align daily forecast items to left */
+}
