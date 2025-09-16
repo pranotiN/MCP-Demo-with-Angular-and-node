@@ -110,13 +110,12 @@ You can interact with the weather application in two ways:
     *   In the first text box (labeled "Enter city"), type a city name (e.g., `London`, `New York`, `Paris`).
     *   Click the "Get Weather" button.
 
-2.  **By Asking a Question (AI-Powered):**
+2.  **By Asking a Question (AI-Powered):
     *   In the second text box (labeled "Ask a question like 'what is the weather in London tomorrow?'"), type a natural language query.
     *   Examples:
         *   `what is the weather in Pune?`
         *   `forecast for Berlin tomorrow`
         *   `weather in Tokyo next 7 days`
-        *   `what is the temperature in Sydney on 2025-10-26?`
     *   Click the "Ask" button.
 
 ## AI Capabilities Explained
@@ -138,33 +137,3 @@ The application incorporates AI capabilities primarily in its Node.js backend fo
 *   **"City not found" or incorrect city extraction:**
     *   Try rephrasing your query. The NLP is simple and might not understand all variations.
     *   Check the Node.js backend terminal for `console.log` outputs from the `extractCityAndDate` function to see what it's extracting.
-
-## Git Commands (for committing your changes)
-
-To save your changes to a Git repository, follow these steps:
-
-1.  **Initialize a Git repository** in your `MCP` directory (if you haven't already):
-    ```bash
-    cd /Users/pranotinandurkar/Desktop/MCP/
-    git init
-    ```
-
-2.  **Add all project files to the staging area:**
-    ```bash
-    git add .
-    ```
-
-3.  **Commit your changes:**
-    ```bash
-    git commit -m "feat: Initial MCP Weather Demo with Angular and Node.js backend"
-    ```
-
-4.  **Link to a remote repository and push (if you have one):**
-    *   If you have a remote repository (e.g., on GitHub, GitLab, Bitbucket), you would add it like this (replace `<your-remote-url>`):
-        ```bash
-        git remote add origin <your-remote-url>
-        ```
-    *   Then, push your changes:
-        ```bash
-        git push -u origin master # or main, depending on your branch name
-        ```

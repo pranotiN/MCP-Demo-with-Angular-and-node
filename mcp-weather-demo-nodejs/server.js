@@ -22,8 +22,8 @@ function extractCityAndDate(query) {
     let city = null;
     let date = null;
 
-    // Updated city extraction regex
-    let match = query.match(/(?:in|of|for)\s+([a-zA-Z]+(?:[\s-][a-zA-Z]+)*)/i);
+    // Updated city extraction regex with lookahead for date keywords or end of string
+    let match = query.match(/(?:in|of|for)\s+([a-zA-Z\s]+?)(?=\s+(?:today|tomorrow|next|on)|\s*$)/i);
     console.log('Regex match result:', match);
     if (match && match[1]) {
         city = match[1].trim();
